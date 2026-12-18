@@ -1,5 +1,7 @@
 # dz21 — indexed-word text compression
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25367498.svg)](https://doi.org/10.5281/zenodo.25367498)
+
 Lossless text compression built around a shared indexed-word
 dictionary, prefix truncation, and adaptive arithmetic coding.
 On English prose it beats brotli -q11 by roughly 15–20%; on
@@ -9,6 +11,9 @@ and keeps the smallest result. Byte-exact reconstruction is
 verified on every test below.
 
 Author: Daren Lockwood
+
+Cite as: Lockwood, Daren (2026). dz21: indexed-word text
+compression. Zenodo. https://doi.org/10.5281/zenodo.25367498
 
 ## How it works
 
