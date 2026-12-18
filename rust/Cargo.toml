@@ -1,0 +1,10 @@
+[package]
+name = "dz21"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the author's v21/v20 compression codecs (pipeline23_v21.py DZ21P hybrid chooser DZHYB1 + pipeline22_v20.py DZ20D/DZ20L/legacy); brotli/zstd via system C libraries, English tables embedded brotli-stored"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
