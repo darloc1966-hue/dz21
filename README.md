@@ -129,5 +129,4 @@ change; old magics (DZ20D and earlier) still decode.
 
 ## Licence
 
-MIT — see `LICENSE`. (Licence choice is the author's to
-confirm before publishing.)
+MIT — see `LICENSE`.
