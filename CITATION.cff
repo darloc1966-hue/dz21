@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "dz21: Indexed-Word Text Compression with Prefix Truncation"
+type: software
+authors:
+  - family-names: "Lockwood"
+    given-names: "Daren"
+repository-code: "https://github.com/darloc1966-hue/dz21"
+url: "https://github.com/darloc1966-hue/dz21"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - lossless compression
+  - text compression
+  - arithmetic coding
+  - dictionary coding
+  - prefix truncation
+  - brotli
+  - zstd
+abstract: >-
+  dz21 is a lossless, byte-exact text compressor built around a
+  shared indexed-word dictionary (8,192-word core) with 4-bit prefix
+  truncation, a shared 8,192-entry endings table, one adaptive
+  arithmetic-coded stream, a phrase-copy channel, and a hybrid
+  chooser that also tries brotli and zstd. It beats brotli -q11 by
+  roughly 15-20% on English prose books; shared tables (51.5 KB
+  brotli-stored) are not counted in blob sizes.
